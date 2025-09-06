@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix movie serach</title>
+    <link rel="icon" type="image/x-icon" href="Netflix-N-Symbol-logo.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="w-[800px] mx-auto align-item-center mt-16">
+        <div class="flex justify-center mb-3">
+         <img src="Netflix-logo.png" alt="" class="w-[200px] items-center">
+        </div>
+        <h1 class="text-center text-neutral-300 font-bold text-4xl ">Search for unlimited movies here enjoy it</h1>
+        <p class="text-neutral-400 text-center mb-4 mt-2">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quod officiis.</p>
+        <div class="flex gap-4">
+          <input type="text" placeholder="Enter movie name" id="movieInput" class="px-6 py-5 rounded-lg w-[600px] border-none bg-[#eeeeee20] text-white border-black">
+          <button onclick="search()" class="px-6 py-5 text-white bg-red-700 rounded-lg hover:bg-red-600 w-[200px]">Search movie</button>
+        </div>
+    </div>
+
+    <div class="w-[800px] mx-auto align-item-center mt-12 flex gap-16 " id="container">
+        <div class="banner relative">
+            <img src="https://m.media-amazon.com/images/M/MV5BNWMwODYyMjQtMTczMi00NTQ1LWFkYjItMGJhMWRkY2E3NDAyXkEyXkFqcGc@._V1_SX300.jpg" alt="" class="w-[300px] rounded-lg" id="poster">
+            <p class="suggestion text-white text-sm absolute top-3  start-3 px-6 py-2 bg-green-500 rounded-lg font-semibold" id="suggestion"></p>
+            <div class="yellow bg-yellow-500"></div>
+            <!-- <p class="suggestionYellow text-white text-sm absolute top-3  start-3 px-6 py-2 bg-yellow-500 rounded-lg font-semibold" id="suggestionYellow"></p>
+            <p class="suggestionRed text-white text-sm absolute top-3  start-3 px-6 py-2 bg-red-500 rounded-lg font-semibold" id="suggestionRed"></p> -->
+
+
+        </div>
+        <div>
+        <h1 class="text-3xl font-bold text-white " id="title">Naruto</h1>
+        <p class="text-md text-white w-[450px] border-b pb-2 font-light" id="desc">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Laboriosam, minima.</p>
+        <p class="text-neutral-400 font-light text-lg mt-2 ">Year :     <span class="font-medium" id="year">2024</span></p>
+        <p class="text-neutral-400 font-light text-lg mt-2 ">Released :   <span class="font-medium" id="released">25 Mar 2022</span></p>
+        <p class="text-neutral-400 font-light text-lg mt-2 ">Duration :   <span class="font-medium" id="duration">187</span></p>
+        <p class="text-neutral-400 font-light text-lg mt-2 ">Genre :   <span class="font-medium" id="genre">action</span></p>
+        <p class="text-neutral-400 font-light text-lg mt-2 ">Director :   <span class="font-medium" id="director">Anadan</span></p>
+        <p class="text-neutral-400 font-light text-lg mt-2 ">Actors :   <span class="font-medium" id="actor">Vijay</span></p>
+        <p class="text-neutral-400 font-light text-lg mt-2 ">Language :   <span class="font-medium" id="language">Hindi</span></p>
+        <p class="text-neutral-400 font-light text-lg mt-2 ">Award :   <span class="font-medium" id="award">OCR</span></p>
+        <p class="text-neutral-400 font-light text-lg mt-2 ">imdbRating :   <span class="font-medium" id="rating">4.5</span></p>
+        
+        </div>
+
+
+    </div>
+
+        <h1 class="text-2xl font-semibold text-[#6D6D6D] text-center mt-44" id="error"></h1>
+
+
+
+    <script src="app.js"></script>
+</body>
+</html>
